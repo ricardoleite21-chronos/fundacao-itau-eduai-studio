@@ -37,4 +37,4 @@ Quais decisões devem permanecer sob responsabilidade humana mesmo quando a IA a
 - Escola Fundação Itaú — apresentação do curso — https://www.fundacaoitau.org.br/noticias/noticias/escola-fundacao-itau-lanca-curso-de-inteligencia-artificial-para-educadores (Consulta e citação; verificar autorização e contexto)
 
 ## Governança
-Rascunho. Revisar pedagogia, fatos, vieses, acessibilidade, privacidade e direitos de uso; não atribuir nota automática.
+Revisar pedagogia, fatos, vieses, acessibilidade, privacidade e direitos de uso; não atribuir nota automática.
