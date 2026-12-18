@@ -1,0 +1,81 @@
+{
+  "model_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+  "runtime_version": "0.3.38",
+  "elapsed_seconds": 10.95,
+  "status": "draft",
+  "model_validation": "JSON e estrutura aceitos; conteúdo requer revisão humana.",
+  "plan": {
+    "version": "eduai-plan-v1",
+    "brief": {
+      "topic": "IA generativa, dados e pensamento crítico",
+      "discipline": "Filosofia",
+      "partner": "Ciência de Dados",
+      "level": "Ensino Médio Integrado (EPT)",
+      "objective": "Distinguir argumento, evidência e opinião em uma resposta gerada por IA; justificar limites e decisões humanas.",
+      "minutes": 60,
+      "adaptations": [
+        "Linguagem simples",
+        "Alternativa textual",
+        "Atividade sem internet",
+        "Ritmo flexível"
+      ],
+      "sources": [
+        {
+          "title": "Escola Fundação Itaú — apresentação do curso",
+          "url": "https://www.fundacaoitau.org.br/noticias/noticias/escola-fundacao-itau-lanca-curso-de-inteligencia-artificial-para-educadores",
+          "usage": "Consulta e citação"
+        }
+      ]
+    },
+    "engine": "gguf-local",
+    "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "stages": [
+      {
+        "name": "Abertura e diagnóstico",
+        "minutes": 12,
+        "task": "Olá, jovens! Nós vamos explorar a IA generativa e como ela pode nos ajudar a pensar críticamente sobre dados e argumentos. Vamos começar com uma abertura simples e interdisciplinar."
+      },
+      {
+        "name": "Investigação interdisciplinar",
+        "minutes": 30,
+        "task": "Agora, vamos praticar a identificação de argumento, evidência e opinião em uma resposta gerada por IA. Vamos analisar uma resposta e vocês precisam classificá-la como argumento, evidência ou opinião."
+      },
+      {
+        "name": "Síntese e avaliação formativa",
+        "minutes": 18,
+        "task": "Agora, vamos refletir sobre o que aprendemos. Como podemos usar esta habilidade em nossas vidas diárias? E como podemos usar esta habilidade para melhorar nossas decisões?"
+      }
+    ],
+    "assessment": [
+      {
+        "criterion": "Compreensão conceitual",
+        "evidence": "Explica o tema em suas palavras, com exemplo."
+      },
+      {
+        "criterion": "Integração das áreas",
+        "evidence": "Relaciona as duas disciplinas e justifica a conexão."
+      },
+      {
+        "criterion": "Pensamento crítico",
+        "evidence": "Distingue afirmação, evidência e dúvida; revê conclusão após feedback."
+      }
+    ],
+    "adaptation_actions": [
+      "Use instruções curtas, um exemplo por etapa e explique termos técnicos.",
+      "Ofereça descrição das imagens e gráficos, leitura em texto e instruções que não dependam de cor.",
+      "Disponibilize a ficha impressa antes da aula; não exija conta ou celular.",
+      "Permita tempo adicional, resposta oral ou escrita e pausas conforme necessidade."
+    ],
+    "media_lab": {
+      "scenario": "Um texto gerado por IA afirma, sem indicar fonte, que uma nova tecnologia resolve todos os problemas de aprendizagem.",
+      "steps": [
+        "Identifique a afirmação verificável e separe opinião de evidência.",
+        "Procure duas fontes independentes, registrando autoria e data.",
+        "Compare evidências, identifique lacunas e reescreva a conclusão com incertezas.",
+        "Declare se IA foi utilizada e o que foi modificado pelo grupo."
+      ]
+    },
+    "future_question": "Quais decisões devem permanecer sob responsabilidade humana mesmo quando a IA apoia o ensino?",
+    "review_note": "Rascunho. Revisar pedagogia, fatos, vieses, acessibilidade, privacidade e direitos de uso; não atribuir nota automática."
+  }
+}
